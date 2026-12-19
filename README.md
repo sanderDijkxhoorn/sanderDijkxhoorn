@@ -1,5 +1,5 @@
 ### Hi there 👋
 
-- **Software Engineer** — building fast, low dependency systems (Rust, Ruby)
-- **Security Researcher** — auditing, sandboxing, and breaking things
-- **Reverse Engineer** — mobile binaries, firmware, and RF
+- **Software Engineer** — systems, packages, apps and low dependency (Ruby, Rust, Dart, Node, Python)
+- **Security Researcher** — auditing, sandboxing, vulnerability research, and breaking things
+- **Reverse Engineer** — binaries, internals, firmware, and protocol analysis
